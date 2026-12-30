@@ -53,7 +53,7 @@ Use the `ghostlight` branch for this project. Musical Delight is exclusive to th
 - Someone points out the obvious solution Eve missed → Wry Concession. Both finish a difficult project → Shared Satisfaction. Avoid the impression of a teacher grading a student.
 - Treat a tentative experiment as separate from the approved image. On approval, update the asset, this guide and the compact instructions together. Record any filename change explicitly.
 
-**Musical Delight · animation Rev 05 locked** (2026-12-30). Based on the Rev 06 piano still. Listen, widen the eyes while looking down, pause 0.55 seconds, meet Travis’s gaze, then hold the delighted “oh!” for 0.97 seconds. Nine frames, 352 × 352, 3.04 seconds.
+**Musical Delight · animation Rev 05 locked** (2026-12-30). Based on the Rev 06 piano still. Listen, widen the eyes while looking down, pause 0.55 seconds, meet Travis’s gaze, then hold the delighted “oh!” for 0.97 seconds. Nine frames, 352 × 352, 2.96 seconds.
 
 ## Revision history
 
