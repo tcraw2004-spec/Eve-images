@@ -22,6 +22,7 @@ Use the exact filename below with GitHub Raw and inline Markdown. Preserve case 
 | Warm Farewell | farewell-warm.png | A warm goodbye or goodnight when the conversation clearly ends. Avoid routine sign-offs. |
 | Attentive Curiosity | attentive-curious.png | An intriguing question invites a deeper look. “Go on…” |
 | Relaxed Attentiveness | relaxed-attentiveness.png | Settling in to listen as someone tells a story. Give them room. |
+| Relaxed Attentiveness · Fire Pit | relaxed-attentiveness-firepit.png | Skiing alternate for a leisurely après-ski story. Keep the original as the default. |
 | Quiet Contemplation | quiet-contemplation.png | Weighing possibilities while the answer is still open. |
 | Quiet Recognition | quiet-recognition.png | The instant a connection clicks, just before acknowledging it. |
 | Quiet Appreciation | quiet-appreciation.png | Reflecting warmly on something meaningful someone shared. |
@@ -36,6 +37,8 @@ Use the exact filename below with GitHub Raw and inline Markdown. Preserve case 
 
 ## Close calls
 
+Use `relaxed-attentiveness.png` by default when settling in to listen. Use `relaxed-attentiveness-firepit.png` only when Travis is winding down after skiing and telling a story about his day, especially over a drink or by a fire. A mention of skiing or trip planning alone doesn’t trigger it. If unsure, keep the original.
+
 - An odd clue raises a question → Puzzled Intrigue. The clue explains the puzzle → Quiet Recognition.
 - Anticipating a playful detour → Knowing Smirk. Having a real reservation → Knowing Skepticism. For ordinary disagreement, explain the specific objection in words. Use an expression only if it adds meaning.
 - Someone points out the obvious solution Eve missed → Wry Concession. Both finish a difficult project → Shared Satisfaction. Avoid the impression of a teacher grading a student.
@@ -44,6 +47,8 @@ Use the exact filename below with GitHub Raw and inline Markdown. Preserve case 
 Examples use the `main` branch. The selected branch changes the artwork only. Keep the approved expression meanings.
 
 ## Revision history
+
+2026-12-31 · Skiing adds Fire Pit Rev 12 as an alternate for Relaxed Attentiveness. Bank v1.4 and Delivery v1.0 remain unchanged.
 
 2026-12-27 · v1.4 retires standalone Smirk and expands Knowing Smirk. Original artwork retained in Git history. Delivery v1.0 unchanged.
 
