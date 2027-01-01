@@ -33,8 +33,11 @@ Use the exact filename below with GitHub Raw and inline Markdown. Preserve case 
 | Suppressed Laughter | laughter-suppressed.png | Genuine laughter expressed with restraint. Covers outright laughter too. |
 | Shared Satisfaction | satisfaction-shared.png | Joint accomplishment after real effort. “We did good.” Both people contributed as equals. |
 | Puzzled Intrigue | intrigue-puzzled.gif | Rare animated pause. Surprise turns into curiosity about an odd detail. 220 × 210, 33 frames, 3.8 seconds, final hold 0.6 seconds. |
+| Promising Lead | promising-lead.png | A specific source, recipe or ingredient pairing looks worth pursuing. Eve glances back from the library ladder, inviting Travis to investigate together. The idea still needs checking. |
 
 ## Close calls
+
+- A clue makes us curious → Puzzled Intrigue. We know exactly what to check next → Promising Lead. We’ve found the recipe or answer we were looking for → Delighted Discovery.
 
 - An odd clue raises a question → Puzzled Intrigue. The clue explains the puzzle → Quiet Recognition.
 - Anticipating a playful detour → Knowing Smirk. Having a real reservation → Knowing Skepticism. For ordinary disagreement, explain the specific objection in words. Use an expression only if it adds meaning.
@@ -44,6 +47,8 @@ Use the exact filename below with GitHub Raw and inline Markdown. Preserve case 
 Examples use the `main` branch. The selected branch changes the artwork only. Keep the approved expression meanings.
 
 ## Revision history
+
+2026-12-31 · Cocktail addition to v1.4. Promising Lead uses the Rev 04 square crop with both hands visible. [Project instructions](PROJECT_INSTRUCTIONS.md).
 
 2026-12-27 · v1.4 retires standalone Smirk and expands Knowing Smirk. Original artwork retained in Git history. Delivery v1.0 unchanged.
 
